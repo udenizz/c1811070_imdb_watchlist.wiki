@@ -1,4 +1,3 @@
-Welcome to the c1811070_imdb_watchlist wiki!
 ![1](https://user-images.githubusercontent.com/101708004/173924001-43b3edfd-8b05-4063-903f-a964f3567019.PNG)
 ![2](https://user-images.githubusercontent.com/101708004/173924043-dc50e313-0484-4c06-a7cb-4a9c7a36a0ca.PNG)
 ![3](https://user-images.githubusercontent.com/101708004/173924046-8bbffd28-2fed-4e23-ad61-af49e8a2f2df.PNG)
